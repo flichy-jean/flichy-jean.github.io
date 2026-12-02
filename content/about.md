@@ -12,7 +12,7 @@ toc:
   - { title: Teaching, id: teaching }
   - { title: Awards, id: awards }
   - { title: Beyond engineering, id: beyond }
-  - { title: Languages, id: languages }
+  - { title: Languages and tests, id: languages }
 ---
 <!-- src : CV ETH ; première promotion : INVENTAIRE A -->
 <p class="lead">Jean Flichy is a final-year student in the Bachelor of Global Engineering, a dual degree between CentraleSupélec and McGill University, specialising in electrical engineering. He is part of the programme's first cohort, co-leads McGill Robotics, and is looking for a master's programme in energy systems from September 2027.</p>
@@ -41,8 +41,8 @@ I want to become an engineer who can take — and defend — the decisions that 
 **McGill University**, Montréal — Bachelor of Global Engineering, Electrical (Years 3–4), since September 2025; expected graduation May 2027. Cumulative GPA 3.87/4.00. Student representative for the Electrical stream.
 <!-- src : CV ETH -->
 
-**CentraleSupélec**, Gif-sur-Yvette — Bachelor of Global Engineering (Years 1–2), 2023–25. Multidisciplinary engineering taught in English, with a mathematics and physics core equivalent to the French *classes préparatoires*. Ranked 3rd of 80 after Year 1; GPA 3.93/4.00 over the two years, 4.00/4.00 in Year 2.
-<!-- src : CV ETH ; INVENTAIRE A ; « Academic Record Summary » (16/10/2026, intitulés des cours uniquement — aucune note par cours publiée) ; brief référents (3.93) -->
+**CentraleSupélec**, Gif-sur-Yvette — Bachelor of Global Engineering (Years 1–2), 2023–25. Multidisciplinary engineering taught in English, with a mathematics and physics core equivalent to the French *classes préparatoires*. Ranked 2nd of 74 in Year 2 and 5th of 77 in Year 1; GPA 3.93/4.00 over the two years, 4.00/4.00 in Year 2.
+<!-- src : CV ETH ; classement : certificat CentraleSupélec du 26/11/2026 (CV ETH final, 30/11) ; INVENTAIRE A ; « Academic Record Summary » (16/10/2026, intitulés des cours uniquement — aucune note par cours publiée) ; brief référents (3.93) -->
 
 Two years at CentraleSupélec covered:
 
@@ -66,7 +66,7 @@ Each year, the timetable stopped several times for an intensive week or a longer
 | Summer 2024 | Social-impact internship | [Used cooking oil and biofuels](/work/used-cooking-oil-biofuels/), Climate Economics Chair |
 | Autumn 2024 | Robotics Bootcamp (one week) | A line-following, obstacle-avoiding robot — winning team |
 | Autumn 2024 | Data & Modelling Week, with Thales | [Radar beam steering](/work/#more) for a coastal radar |
-| Winter 2025 | Organisational Behaviour Week, Business Games Week | Two intensive weeks on management |
+| Winter 2025 | Organisational Behaviour Week, Business Games Week | Two intensive weeks on management; winning team in the business games |
 | Spring 2025 | Physics Challenge | Motor Challenge — winning team |
 | Jan.–July 2025 | Research & design project, L2S laboratory | [JojjoBot](/work/jojjobot-autonomous-sailboat/), an autonomous sailboat |
 | Summer 2025 | Enterprise-discovery internship | [Flying Whales](/work/airship-weather-operability/), weather operability for a cargo airship |
@@ -89,7 +89,7 @@ Courses I enjoyed most: electromagnetic fields and waves (ECSE 353) and fundamen
 
 ## Leadership & representation {#leadership}
 
-- **McGill Robotics — Team Captain (since 2026), member since 2025.** I co-lead a 220-student team building three robots: a drone, a Mars rover and an autonomous underwater vehicle. We manage a CAD 100k budget, balanced for the first time after a CAD 30k deficit, and have raised more than CAD 25,000 so far this year. I also lead the hydrophone sub-team. [More →](/work/mcgill-robotics/)
+- **McGill Robotics — Team Captain (since 2026), member since 2025.** I co-lead a 220-student team building three robots: a drone, a Mars rover and an autonomous underwater vehicle. We manage a CAD 100k budget, balanced for the first time after a CAD 30k deficit, and have raised more than CAD 25,000 so far this year. I also lead the hydrophone sub-team: as a member, I revived the project, which had made no progress since 2017. [More →](/work/mcgill-robotics/)
   <!-- src : CV ETH -->
 - **Bureau des Bachelors, CentraleSupélec — co-founder and President (Nov. 2023 – Feb. 2025).** As the first cohort, we had no student association of our own. With a team of 17 we wrote the statutes, managed a EUR 40k budget for 240 students and organised the first edition of every Bachelor event: two Welcome Weeks with a dozen events, a gala and a first ski trip, for which the school aligned the holidays of its two Bachelor programmes. I also wrote internal rules and a handover guide; the association still runs today with new committees. [More →](/work/bureau-des-bachelors/)
   <!-- src : lettre bourse CS Alumni ; CV ETH -->
@@ -129,7 +129,7 @@ Courses I enjoyed most: electromagnetic fields and waves (ECSE 353) and fundamen
 <li><span class="award-year">2026</span> <span class="award-what"><strong>FORGE Hack</strong>: 2nd place and Best Design Award, with a robot that shoots basketballs.</span></li>
 <li><span class="award-year">2025</span> <span class="award-what"><strong>McGill Engineering Competition</strong>: 3rd place.</span></li>
 <li><span class="award-year">2025</span> <span class="award-what"><strong>IEEE Xtreme</strong> (24-hour programming competition): Top 20 in Canada.</span></li>
-<li><span class="award-year">2023–25</span> <span class="award-what"><strong>Winning team in three CentraleSupélec challenges</strong>: Robotics Bootcamp, Coding Weeks (FloodViz) and the Motor Challenge.</span></li>
+<li><span class="award-year">2023–25</span> <span class="award-what"><strong>Winning team in CentraleSupélec challenges</strong>: Robotics Bootcamp, Coding Weeks (FloodViz), the Motor Challenge and the business games.</span></li>
 <li><span class="award-year">2023–25</span> <span class="award-what"><strong>Five CentraleSupélec merit scholarships</strong>: first-year completion (3rd prize), mathematics (2nd), physics (3rd), human and social sciences (2nd), and student representative engagement.</span></li>
 <li><span class="award-year">2023</span> <span class="award-what"><strong>Concours Général</strong> (French national competition): selected in physics and in English.</span></li>
 <li><span class="award-year">2023</span> <span class="award-what"><strong>Baccalauréat</strong> with highest honours (17.84/20).</span></li>
@@ -155,12 +155,14 @@ Courses I enjoyed most: electromagnetic fields and waves (ECSE 353) and fundamen
 
 [[figures:sailing-dolphin,regatta-le-havre,rugby,marathon]]
 
-## Languages {#languages}
+## Languages and tests {#languages}
 
 <!-- src : CV ETH -->
 <ul class="languages">
 <li><strong>French</strong> native</li>
 <li><strong>English</strong> fluent (C1) — degree taught in English; IELTS Academic 7.5</li>
-<li><strong>German</strong> intermediate (B1)</li>
-<li><strong>Spanish</strong> intermediate (B1)</li>
+<li><strong>German</strong> intermediate (six years at school)</li>
+<li><strong>Spanish</strong> intermediate (four years at school)</li>
+<!-- src : CV ETH final (30/11) ; ajout demandé par Jean le 30/11 -->
+<li><strong>GRE</strong> General Test (November 2026): Quantitative 170, Verbal 161</li>
 </ul>

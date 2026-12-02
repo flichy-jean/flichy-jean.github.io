@@ -13,9 +13,9 @@ hero:
     - { label: See my work, url: /work/, style: primary }
     - { label: CV, url: /cv/, style: secondary }
     - { label: Contact, url: "#contact", style: secondary }
-# INVENTAIRE ✅ : 3e/80 + 3.87 (Jean 09/11) ; 1,250 MW (rapport EIP) ; 220 (CV ETH) ; Marseille-Canaries (CV ETH)
+# INVENTAIRE ✅ : 2e/74 en Year 2 (certificat de classement CentraleSupélec, 26/11 ; CV ETH du 30/11) + 3.87 (Jean 09/11) ; 1,250 MW (rapport EIP) ; 220 (CV ETH) ; Marseille-Canaries (CV ETH)
 tiles:
-  - { value: "3rd of 80", label: "in my CentraleSupélec cohort after Year 1 · cumulative GPA 3.87/4.00" }
+  - { value: "2nd of 74", label: "in my CentraleSupélec cohort in Year 2 · cumulative GPA 3.87/4.00" }
   - { value: "1,250 MW", label: "offshore HVDC converter station I worked on at Chantiers de l'Atlantique (2026)" }
   - { value: "220 students", label: "in McGill Robotics, which I co-lead as Team Captain" }
   - { value: "Marseille → Canaries", label: "offshore sailing passage, summer 2026" }

@@ -24,7 +24,7 @@ gallery:
 ---
 <!-- src générale : CV ETH ; robotics/Sponsor Pres.pdf (plaquette 2025-26) ; shield : Jean 09/11 (validé en simulation, tests en cours) + robotics/shield_simulation&info/shield_simulation.asc/.raw (analyse AC LTspice du 01/04/2026, lue le 25/11). -->
 
-**TL;DR** — McGill Robotics is a student design team of 220 members building three competition robots. As Team Captain, I co-lead it with a co-director: we approve budgets, chair the executive meetings, organise team-wide events and run the business team. We manage a CAD 100k budget, balanced this year for the first time after a CAD 30k deficit, and have already raised more than CAD 25,000 this year. I also lead the hydrophone sub-team, whose filter shield I designed as a member: a PCB is now in testing.
+**TL;DR** — McGill Robotics is a student design team of 220 members building three competition robots. As Team Captain, I co-lead it with a co-director: we approve budgets, chair the executive meetings, organise team-wide events and run the business team. We manage a CAD 100k budget, balanced this year for the first time after a CAD 30k deficit, and have already raised more than CAD 25,000 this year. I also lead the hydrophone sub-team: as a member, I revived the project, which had made no progress since 2017, and designed its filter shield; a PCB is now in testing.
 
 ## Context
 
@@ -47,9 +47,9 @@ The teams had done well before my term: first place for the design presentation 
 
 ## The hydrophone filter shield: from member to lead
 
-The underwater vehicle locates an acoustic pinger, which emits between 25 and 40 kHz, by comparing the signals of several hydrophones. The hydrophone signals have to be amplified, and everything outside that band filtered out, before they can be processed. I designed that filtering stage.
+The underwater vehicle locates an acoustic pinger, which emits between 25 and 40 kHz, by comparing the signals of several hydrophones. The hydrophone signals have to be amplified, and everything outside that band filtered out, before they can be processed. The hydrophone project had made no progress since 2017; as a member, I revived it and designed that filtering stage.
 
-<!-- src : Jean (25/11) : hydrophone lead cette année, supervise les 4 nouveaux membres ; problème compris, PCB designé, en phase de test. -->
+<!-- src : CV ETH final (30/11) : projet relancé, aucune avancée depuis 2017. Jean (25/11) : hydrophone lead cette année, supervise les 4 nouveaux membres ; problème compris, PCB designé, en phase de test. -->
 - **Circuit.** A preamplifier, four band-pass filter stages and an output amplifier, built around op-amps.
 - **Simulation.** In my LTspice model, the chain gives about 60 dB of gain across the 25–40 kHz band, while a 1 kHz signal comes out more than 100 dB lower. I also checked the design in MATLAB.
 - **This year, as hydrophone lead,** I supervise four new members. We have worked through the problem, designed a PCB for the shield and are now testing it.
