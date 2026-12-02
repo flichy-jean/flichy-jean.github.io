@@ -49,12 +49,12 @@ more:
   - title: VizAdrift — could a boat drift home to France?
     meta: CentraleSupélec project week · Year 1 Modelling Week · two weeks
     year: "2024"
-    summary: We studied North Atlantic weather regimes in historical data, coded a low-order atmospheric model (Charney–DeVore) in Python, measured its predictability with Lyapunov exponents and turned it into winds pushing a kite-towed boat from Montréal. Under a stable blocking regime it never reaches France; with westerly winds it can, in 35 to 100 days.
+    summary: We studied North Atlantic weather regimes in historical data, coded a low-order atmospheric model (Charney–DeVore) in Python and validated it against 30 years of ERA5 data. We then measured its predictability with Lyapunov exponents and turned it into winds pushing a kite-towed boat from Montréal. Under a stable blocking regime it never reaches France; with westerly winds it can, in 35 to 100 days.
     tags: [Modelling, Weather]
     filters: [Research]
     image: { base: /img/projects/vizadrift-trajectories, h: 450, max_w: 855, alt: "Map of the North Atlantic with dozens of simulated 100-day drift trajectories curving towards Iceland and Scandinavia under a stable blocking regime" }
     # image : diapo 29 de la présentation VizAdrift (SHOTLIST #20)
-    # src : présentation finale VizAdrift (sources/2026-11-23). ⚠️ « validé sur 30 ans de données » retiré (cité comme amélioration future).
+    # src : présentation finale VizAdrift (sources/2026-11-23) ; validation sur 30 ans de données ERA5 : Jean (01/12).
   - title: FloodViz — urban flooding
     meta: CentraleSupélec project week · Coding Weeks, with Onepoint Bordeaux · two weeks
     year: "2023"
